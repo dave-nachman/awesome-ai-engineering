@@ -153,6 +153,7 @@
 - [LangSmith](https://www.langchain.com/langsmith) - "LangSmith is an all-in-one developer platform for every step of the LLM-powered application lifecycle, whether you’re building with LangChain or not".
 - [Inspect](https://inspect.ai-safety-institute.org.uk/) - "An open-source framework for large language model evaluations".
 - [Weights & Biases Weave](https://wandb.ai/site/weave/) — "W&B Weave is here to help developers build and iterate on their AI applications with confidence."
+- [Uncoil](https://uncoil.dev/) - Hosted tracing for AI agents: tool calls, LLM calls, cost and failures per run, with TypeScript and Python SDKs.
 
 ### App building
 
